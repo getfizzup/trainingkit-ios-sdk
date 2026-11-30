@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
 // swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name TrainingKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import AVFAudio
 import AVFoundation
 import AVKit
@@ -127,10 +127,10 @@ extension TrainingKit::StreamingWorkoutController : TrainingKit::RemoteManagerDe
   @objc deinit
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidLoad()
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillAppear(_ animated: Swift::Bool)
-  @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillLayoutSubviews()
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidLayoutSubviews()
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillDisappear(_ animated: Swift::Bool)
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillTransition(to size: CoreFoundation::CGSize, with coordinator: any UIKit::UIViewControllerTransitionCoordinator)
+  @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func traitCollectionDidChange(_ previousTraitCollection: UIKit::UITraitCollection?)
   @_Concurrency::MainActor @preconcurrency open func shouldDisplayCloseButton() -> Swift::Bool
   @_Concurrency::MainActor @preconcurrency open func saveSession(state: TrainingKit::SaveWorkoutState)
   @_Concurrency::MainActor @preconcurrency open func quitWorkout()
@@ -156,6 +156,8 @@ extension TrainingKit::StreamingWorkoutController : TrainingKit::RemoteManagerDe
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillAppear(_ animated: Swift::Bool)
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidAppear(_ animated: Swift::Bool)
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillDisappear(_ animated: Swift::Bool)
+  @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillLayoutSubviews()
+  @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func traitCollectionDidChange(_ previousTraitCollection: UIKit::UITraitCollection?)
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidLayoutSubviews()
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillTransition(to size: CoreFoundation::CGSize, with _: any UIKit::UIViewControllerTransitionCoordinator)
 }
@@ -223,7 +225,6 @@ extension TrainingKit::ExerciseController : UIKit::UIScrollViewDelegate {
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidLoad()
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillAppear(_ animated: Swift::Bool)
   @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewWillDisappear(_ animated: Swift::Bool)
-  @_documentation(visibility: internal) @_Concurrency::MainActor @preconcurrency @objc override dynamic open func viewDidLayoutSubviews()
   @objc deinit
   @_Concurrency::MainActor @preconcurrency open func saveSession(state: TrainingKit::SaveWorkoutState)
   @objc @_Concurrency::MainActor @preconcurrency open func quitWorkout()
@@ -232,6 +233,9 @@ extension TrainingKit::ExerciseController : UIKit::UIScrollViewDelegate {
   @_Concurrency::MainActor @preconcurrency open func log(_ message: Swift::String, context: [Swift::String : Swift::AnyHashable]? = nil)
 }
 extension TrainingKit::StreamingWorkoutController : UIKit::UIToolbarDelegate {
+}
+extension TrainingKit::StreamingWorkoutController : UIKit::UIGestureRecognizerDelegate {
+  @_Concurrency::MainActor @preconcurrency @objc dynamic public func gestureRecognizer(_: UIKit::UIGestureRecognizer, shouldReceive touch: UIKit::UITouch) -> Swift::Bool
 }
 extension Foundation::Data {
   public var streamingVideo: TrainingKit::Video? {

@@ -3519,35 +3519,6 @@
           },
           {
             "kind": "Function",
-            "name": "viewWillLayoutSubviews",
-            "printedName": "viewWillLayoutSubviews()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@TrainingKit@objc(cs)ClassicWorkoutController(im)viewWillLayoutSubviews",
-            "mangledName": "$s11TrainingKit24ClassicWorkoutControllerC22viewWillLayoutSubviewsyyF",
-            "moduleName": "TrainingKit",
-            "overriding": true,
-            "isOpen": true,
-            "objc_name": "viewWillLayoutSubviews",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "AccessControl",
-              "Override",
-              "Documentation"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "viewDidLayoutSubviews",
             "printedName": "viewDidLayoutSubviews()",
             "children": [
@@ -3640,6 +3611,49 @@
             "overriding": true,
             "isOpen": true,
             "objc_name": "viewWillTransitionToSize:withTransitionCoordinator:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "Override",
+              "Documentation"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "traitCollectionDidChange",
+            "printedName": "traitCollectionDidChange(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UITraitCollection?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UITraitCollection",
+                    "printedName": "UIKit.UITraitCollection",
+                    "usr": "c:objc(cs)UITraitCollection"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@TrainingKit@objc(cs)ClassicWorkoutController(im)traitCollectionDidChange:",
+            "mangledName": "$s11TrainingKit24ClassicWorkoutControllerC24traitCollectionDidChangeyySo07UITraitG0CSgF",
+            "moduleName": "TrainingKit",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "traitCollectionDidChange:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
@@ -4949,6 +4963,78 @@
             "overriding": true,
             "isOpen": true,
             "objc_name": "viewWillDisappear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "Override",
+              "Documentation"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewWillLayoutSubviews",
+            "printedName": "viewWillLayoutSubviews()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@TrainingKit@objc(cs)ExerciseController(im)viewWillLayoutSubviews",
+            "mangledName": "$s11TrainingKit18ExerciseControllerC22viewWillLayoutSubviewsyyF",
+            "moduleName": "TrainingKit",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "viewWillLayoutSubviews",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "Override",
+              "Documentation"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "traitCollectionDidChange",
+            "printedName": "traitCollectionDidChange(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UITraitCollection?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UITraitCollection",
+                    "printedName": "UIKit.UITraitCollection",
+                    "usr": "c:objc(cs)UITraitCollection"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@TrainingKit@objc(cs)ExerciseController(im)traitCollectionDidChange:",
+            "mangledName": "$s11TrainingKit18ExerciseControllerC24traitCollectionDidChangeyySo07UITraitF0CSgF",
+            "moduleName": "TrainingKit",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "traitCollectionDidChange:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
@@ -6908,35 +6994,6 @@
           },
           {
             "kind": "Function",
-            "name": "viewDidLayoutSubviews",
-            "printedName": "viewDidLayoutSubviews()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@TrainingKit@objc(cs)StreamingWorkoutController(im)viewDidLayoutSubviews",
-            "mangledName": "$s11TrainingKit26StreamingWorkoutControllerC21viewDidLayoutSubviewsyyF",
-            "moduleName": "TrainingKit",
-            "overriding": true,
-            "isOpen": true,
-            "objc_name": "viewDidLayoutSubviews",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "AccessControl",
-              "Override",
-              "Documentation"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "saveSession",
             "printedName": "saveSession(state:)",
             "children": [
@@ -7489,6 +7546,45 @@
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "gestureRecognizer",
+            "printedName": "gestureRecognizer(_:shouldReceive:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIGestureRecognizer",
+                "printedName": "UIKit.UIGestureRecognizer",
+                "usr": "c:objc(cs)UIGestureRecognizer"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UITouch",
+                "printedName": "UIKit.UITouch",
+                "usr": "c:objc(cs)UITouch"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@TrainingKit@objc(cs)StreamingWorkoutController(im)gestureRecognizer:shouldReceiveTouch:",
+            "mangledName": "$s11TrainingKit26StreamingWorkoutControllerC17gestureRecognizer_13shouldReceiveSbSo09UIGestureG0C_So7UITouchCtF",
+            "moduleName": "TrainingKit",
+            "objc_name": "gestureRecognizer:shouldReceiveTouch:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -7598,17 +7694,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "TrainingKitInterface",
-            "printedName": "TrainingKitInterface",
-            "usr": "s:11TrainingKit0aB9InterfaceP",
-            "mangledName": "$s11TrainingKit0aB9InterfaceP"
-          },
-          {
-            "kind": "Conformance",
             "name": "TrainingKitLogInterface",
             "printedName": "TrainingKitLogInterface",
             "usr": "s:11TrainingKit0aB12LogInterfaceP",
             "mangledName": "$s11TrainingKit0aB12LogInterfaceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "TrainingKitInterface",
+            "printedName": "TrainingKitInterface",
+            "usr": "s:11TrainingKit0aB9InterfaceP",
+            "mangledName": "$s11TrainingKit0aB9InterfaceP"
           },
           {
             "kind": "Conformance",
@@ -12196,13 +12292,21 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "SnapKit",
+        "printedName": "SnapKit",
         "declKind": "Import",
         "moduleName": "TrainingKit",
         "declAttributes": [
+          "AccessControl",
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TrainingKit"
       },
       {
         "kind": "Import",
@@ -32114,14 +32218,14 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/Extensions\/ClassicWorkoutController+StoreSubscriber.swift",
       "kind": "BooleanLiteral",
-      "offset": 9476,
+      "offset": 9464,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/Extensions\/ClassicWorkoutController+StoreSubscriber.swift",
       "kind": "BooleanLiteral",
-      "offset": 10799,
+      "offset": 10612,
       "length": 4,
       "value": "true"
     },
@@ -32134,71 +32238,78 @@
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
-      "kind": "FloatLiteral",
-      "offset": 1460,
-      "length": 3,
-      "value": "0.0"
+      "kind": "Array",
+      "offset": 1266,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1580,
+      "offset": 1706,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "Dictionary",
-      "offset": 3040,
+      "offset": 3545,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12506,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 14619,
+      "offset": 16915,
       "length": 18,
       "value": "\"SlideAnimationAE\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 14647,
+      "offset": 16943,
       "length": 6,
       "value": "\"json\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 15172,
+      "offset": 17468,
       "length": 25,
       "value": "\"wk_action_slide_workout\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 15267,
+      "offset": 17563,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 15878,
+      "offset": 18174,
       "length": 3,
       "value": "-10"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 22642,
+      "offset": 25841,
       "length": 5,
       "value": "0.500"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 23789,
+      "offset": 26988,
       "length": 4,
       "value": "true"
     },
@@ -32212,112 +32323,112 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 983,
+      "offset": 1185,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1034,
+      "offset": 1236,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1177,
+      "offset": 1379,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1216,
+      "offset": 1418,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1384,
+      "offset": 1586,
       "length": 2,
       "value": "17"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1414,
+      "offset": 1616,
       "length": 2,
       "value": "34"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "StringLiteral",
-      "offset": 1523,
+      "offset": 1725,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1745,
+      "offset": 1947,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "StringLiteral",
-      "offset": 1940,
+      "offset": 2142,
       "length": 20,
       "value": "\"wk_exercise_revise\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "StringLiteral",
-      "offset": 2013,
+      "offset": 2215,
       "length": 21,
       "value": "\"wk_exercise_revised\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "StringLiteral",
-      "offset": 2158,
+      "offset": 2360,
       "length": 11,
       "value": "\"checkmark\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3689,
+      "offset": 3891,
       "length": 8,
       "value": "0xFFFFFF"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3740,
+      "offset": 3942,
       "length": 8,
       "value": "0x000000"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "Array",
-      "offset": 3793,
+      "offset": 3995,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3829,
+      "offset": 4031,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3869,
+      "offset": 4071,
       "length": 5,
       "value": "false"
     },
@@ -32429,42 +32540,42 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3635,
+      "offset": 3690,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3758,
+      "offset": 3813,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5244,
+      "offset": 5299,
       "length": 8,
       "value": "0xFFFFFF"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5295,
+      "offset": 5350,
       "length": 8,
       "value": "0x000000"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5337,
+      "offset": 5392,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ExerciseVideoController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5377,
+      "offset": 5432,
       "length": 5,
       "value": "false"
     },
@@ -32478,79 +32589,100 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 656,
+      "offset": 967,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1631,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
+      "kind": "Array",
+      "offset": 1822,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 811,
+      "offset": 1929,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1143,
+      "offset": 2261,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 1351,
+      "offset": 2469,
       "length": 16,
       "value": "\"speaker.2.fill\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 1385,
+      "offset": 2503,
       "length": 24,
       "value": "\"wk_action_sounds_music\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 1465,
+      "offset": 2583,
       "length": 24,
       "value": "\"wk_action_sounds_music\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 1806,
+      "offset": 2924,
       "length": 24,
       "value": "\"wk_action_quit_workout\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 1978,
+      "offset": 3096,
       "length": 12,
       "value": "\"quitButton\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 2400,
+      "offset": 3518,
       "length": 26,
       "value": "\"wk_action_resume_workout\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2672,
+      "offset": 3790,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
       "kind": "StringLiteral",
-      "offset": 2716,
+      "offset": 3834,
       "length": 13,
       "value": "\"play.circle\""
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PauseController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21707,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
@@ -32701,353 +32833,388 @@
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
-      "kind": "FloatLiteral",
-      "offset": 4460,
-      "length": 3,
-      "value": "0.6"
+      "kind": "BooleanLiteral",
+      "offset": 4195,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "FloatLiteral",
-      "offset": 4885,
+      "offset": 5178,
       "length": 4,
       "value": "15.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "FloatLiteral",
-      "offset": 4931,
+      "offset": 5224,
       "length": 4,
       "value": "15.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "FloatLiteral",
-      "offset": 5176,
+      "offset": 5469,
       "length": 4,
       "value": "15.0"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
+      "kind": "Array",
+      "offset": 5810,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6782,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6939,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5507,
+      "offset": 7093,
       "length": 2,
       "value": "28"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5553,
+      "offset": 7139,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5607,
+      "offset": 7193,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5642,
+      "offset": 7228,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5820,
+      "offset": 7406,
       "length": 3,
       "value": "999"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6001,
+      "offset": 7587,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6180,
+      "offset": 7766,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6253,
+      "offset": 7839,
       "length": 3,
       "value": "998"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "BooleanLiteral",
-      "offset": 30709,
+      "offset": 41605,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33786,
+      "offset": 45113,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33814,
+      "offset": 45141,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/PromptController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36823,
+      "offset": 48839,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1747,
+      "offset": 1700,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2048,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 2066,
+      "offset": 2422,
       "length": 3,
       "value": "0.9"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2078,
+      "offset": 2434,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2103,
+      "offset": 2459,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2404,
+      "offset": 2760,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2493,
+      "offset": 2849,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2670,
+      "offset": 3026,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2814,
+      "offset": 3170,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2835,
+      "offset": 3191,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2979,
+      "offset": 3335,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 3143,
+      "offset": 3499,
       "length": 3,
       "value": "0.9"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 3155,
+      "offset": 3511,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3205,
+      "offset": 3561,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3600,
+      "offset": 3956,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3708,
+      "offset": 4064,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5524,
+      "offset": 5880,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 6286,
+      "offset": 6642,
       "length": 13,
       "value": "\"music.notes\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6381,
+      "offset": 6737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6813,
+      "offset": 7169,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6920,
+      "offset": 7276,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7315,
+      "offset": 7671,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 7450,
+      "offset": 7806,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 7825,
+      "offset": 8181,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 7911,
+      "offset": 8267,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 7946,
+      "offset": 8302,
       "length": 17,
       "value": "\"🤖 Skip Admin\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8067,
+      "offset": 8423,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 8126,
+      "offset": 8482,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 8256,
+      "offset": 8612,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 8327,
+      "offset": 8683,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 8389,
+      "offset": 8745,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9289,
+      "offset": 9645,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9412,
+      "offset": 9768,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "StringLiteral",
-      "offset": 10361,
+      "offset": 11182,
       "length": 13,
       "value": "\"orientation\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
       "kind": "Dictionary",
-      "offset": 11916,
+      "offset": 12969,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/StreamingWorkoutController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 58790,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Decode\/ClassicWorkoutConfiguration.swift",
@@ -33263,6 +33430,13 @@
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Decode\/ClassicWorkoutConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 2347,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Decode\/ClassicWorkoutConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2379,
       "length": 5,
       "value": "false"
     },
@@ -33864,14 +34038,14 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Decode\/TaskList.swift",
       "kind": "BooleanLiteral",
-      "offset": 23870,
+      "offset": 24296,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Decode\/TaskList.swift",
       "kind": "BooleanLiteral",
-      "offset": 26824,
+      "offset": 27399,
       "length": 5,
       "value": "false"
     },
@@ -36313,64 +36487,50 @@
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 897,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 927,
-      "length": 2,
-      "value": "70"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1241,
+      "offset": 1073,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1314,
+      "offset": 1146,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1676,
+      "offset": 1508,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "StringLiteral",
-      "offset": 2160,
+      "offset": 1992,
       "length": 7,
       "value": "\"fr_FR\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2223,
+      "offset": 2055,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "StringLiteral",
-      "offset": 2752,
+      "offset": 2584,
       "length": 3,
       "value": "\"s\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ChronoView.swift",
       "kind": "FloatLiteral",
-      "offset": 3321,
+      "offset": 3153,
       "length": 3,
       "value": "0.2"
     },
@@ -36453,269 +36613,269 @@
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1437,
-      "length": 2,
-      "value": "50"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1478,
-      "length": 2,
-      "value": "50"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 1548,
+      "offset": 1425,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 1965,
+      "offset": 1674,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2094,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2124,
-      "length": 2,
-      "value": "70"
-    },
-    {
-      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 2174,
+      "offset": 1715,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 2214,
+      "offset": 1755,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 2267,
+      "offset": 1808,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 2278,
+      "offset": 1819,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 2318,
+      "offset": 1859,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 2555,
+      "offset": 2096,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 2758,
+      "offset": 2131,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 2944,
+      "offset": 2317,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 2984,
+      "offset": 2357,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3037,
+      "offset": 2410,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3048,
+      "offset": 2421,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 3088,
+      "offset": 2461,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3350,
+      "offset": 2723,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 3403,
+      "offset": 2776,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3607,
+      "offset": 2811,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 3830,
+      "offset": 3034,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 3870,
+      "offset": 3074,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3923,
+      "offset": 3127,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 3934,
+      "offset": 3138,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 3974,
+      "offset": 3178,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 4222,
+      "offset": 3426,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 4426,
+      "offset": 3461,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 4500,
+      "offset": 3535,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 4540,
+      "offset": 3575,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 4593,
+      "offset": 3628,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 4604,
+      "offset": 3639,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 4644,
+      "offset": 3679,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "StringLiteral",
-      "offset": 5047,
+      "offset": 4082,
       "length": 7,
       "value": "\"fr_FR\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 5110,
+      "offset": 4145,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 6305,
+      "offset": 5241,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5366,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5383,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 6446,
+      "offset": 5413,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
       "kind": "FloatLiteral",
-      "offset": 6492,
+      "offset": 5458,
       "length": 3,
       "value": "0.6"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5728,
+      "length": 3,
+      "value": "290"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ClassicWorkoutCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5756,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/CoverButton.swift",
@@ -36804,70 +36964,70 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "FloatLiteral",
-      "offset": 673,
+      "offset": 697,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 685,
+      "offset": 709,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 737,
+      "offset": 761,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 779,
+      "offset": 803,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 817,
+      "offset": 841,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 1335,
+      "offset": 1415,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 1759,
+      "offset": 1839,
       "length": 3,
       "value": "249"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 1914,
+      "offset": 1994,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "FloatLiteral",
-      "offset": 4240,
+      "offset": 4373,
       "length": 4,
       "value": "0.14"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/ExerciseCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 4129,
+      "offset": 4262,
       "length": 5,
       "value": "false"
     },
@@ -36895,7 +37055,7 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/HintView.swift",
       "kind": "IntegerLiteral",
-      "offset": 664,
+      "offset": 534,
       "length": 1,
       "value": "0"
     },
@@ -37035,21 +37195,21 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/OverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5914,
+      "offset": 7456,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/OverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5940,
+      "offset": 7482,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/UI\/Views\/OverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5962,
+      "offset": 7504,
       "length": 5,
       "value": "false"
     },
@@ -37378,182 +37538,182 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1056,
+      "offset": 1103,
       "length": 8,
       "value": "\"warmup\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1200,
+      "offset": 1247,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1279,
+      "offset": 1326,
       "length": 8,
       "value": "\"assets\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1352,
+      "offset": 1399,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1431,
+      "offset": 1478,
       "length": 8,
       "value": "0x828282"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1483,
+      "offset": 1530,
       "length": 20,
       "value": "\"private.voice-only\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1546,
+      "offset": 1593,
       "length": 25,
       "value": "\"private.music-and-voice\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2459,
+      "offset": 2506,
       "length": 15,
       "value": "\"exercise_name\""
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2823,
+      "offset": 2870,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2827,
+      "offset": 2874,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3048,
+      "offset": 3095,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "Array",
-      "offset": 3241,
+      "offset": 3288,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3259,
+      "offset": 3306,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3268,
+      "offset": 3315,
       "length": 4,
       "value": "20.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3278,
+      "offset": 3325,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3298,
+      "offset": 3345,
       "length": 4,
       "value": "20.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3313,
+      "offset": 3360,
       "length": 5,
       "value": "100.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3324,
+      "offset": 3371,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "Array",
-      "offset": 3358,
+      "offset": 3405,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3376,
+      "offset": 3423,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3385,
+      "offset": 3432,
       "length": 4,
       "value": "50.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3395,
+      "offset": 3442,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3415,
+      "offset": 3462,
       "length": 4,
       "value": "50.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3430,
+      "offset": 3477,
       "length": 5,
       "value": "200.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "FloatLiteral",
-      "offset": 3441,
+      "offset": 3488,
       "length": 4,
       "value": "10.0"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3712,
+      "offset": 3759,
       "length": 2,
       "value": "\"\""
     },

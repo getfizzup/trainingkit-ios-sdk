@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		fLUyAlynieHlY20EXg1vnQHOuLY=
+		OjZETUf0K+BT3SS4MafzbxQO3OM=
 		</data>
 		<key>BebasNeue.otf</key>
 		<data>
@@ -30,51 +30,51 @@
 		</data>
 		<key>Headers/TrainingKit-Swift.h</key>
 		<data>
-		3MjpC5vrkF8CuJ65PsofaHbCwe8=
+		fq7G7c5uspo4Y+SJrDI6DA84Oss=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Uvh97+fe8hFJkN0jjfQo2O10ZaM=
+		c78z+5Dotax+65JOnsDZ+apowow=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		SS2MlKKKt9MC64Ar+HkhsMOLmTU=
+		IRyqX8mosmAlKuID++lpc87Z988=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vhrPoVll56H8E1pAeXSXEVopVSg=
+		3fCrCWTWBdr56KoY11cAdtvOfeA=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		R2DdLpM9XSh17/J/DLC61hTCfmA=
+		mvaT+vG/qlGi7WdzsjMe9dBTTQA=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		vhrPoVll56H8E1pAeXSXEVopVSg=
+		3fCrCWTWBdr56KoY11cAdtvOfeA=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		eEjnB3rwRSUJw8Ts2bAHcyTygVM=
+		d+a+FbeX9Rq9muNHS3DvxfwT/sU=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		SS2MlKKKt9MC64Ar+HkhsMOLmTU=
+		IRyqX8mosmAlKuID++lpc87Z988=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		p54icyFRfwquzTzeNFM6kMN2zHA=
+		XX8tTEkQr99si0ui+PfNgAr3ecw=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		M5uaRHuFa5eYrvzBPumfQGsRYeA=
+		YLDE8A3e76wy5WX2hoE11sAie2U=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		p54icyFRfwquzTzeNFM6kMN2zHA=
+		XX8tTEkQr99si0ui+PfNgAr3ecw=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		BASPPv1d0kumK1hBlW6RzPQqG1s=
+		cfqCjROFEDidPaIiqbfdfCZDSIU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -499,7 +499,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4x+ht5DmIvVkH5bo5aOpe9S4jrvLet4MORyajZeg/a0=
+			kynE7RASshL7nHSDUMYOYP+9iUokvMOWdG+14CQsPOc=
 			</data>
 		</dict>
 		<key>BebasNeue.otf</key>
@@ -541,77 +541,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/C3TlZGvQDRjV8ZiLPy07vo5lU7kQnHcp7sH0o9+U+Q=
+			059fGXOs4UZ1xvhoQzTWYEnt1dNFBkMBQSB7dJKZzoU=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/3tSma1515xndNeu3w7wWkSkzSXpmG6Q6KQBRcluHbA=
+			PJ19XYvM2W//HiirN2+R8fYQf6Wlf+O5mrLIfk6jgWU=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			660X81IQzzWDXGGESfUndHaDaB5IdoVAQ0OZgBB2ZYs=
+			zLkYoDaGZScaffp4cWjgiRcEpPutZuCTQQGkhsM6vlo=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BrJAOKHVjBK45U4juFhIvkTTTIT+Na7CplQQVZUUhRs=
+			H86RzzXFIn+8rB7oO85AObKWv2Cl6ojKonKRNLsF6v0=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			660X81IQzzWDXGGESfUndHaDaB5IdoVAQ0OZgBB2ZYs=
+			zLkYoDaGZScaffp4cWjgiRcEpPutZuCTQQGkhsM6vlo=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WRnPZKDbNHQR8AN0xcG4eMiK8SlGlv2m/UrEnpNsdgk=
+			HG98Le0dEpI/m2jHQ8hkGHtbdGuBt83IxZJ+Gmq7N2U=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/3tSma1515xndNeu3w7wWkSkzSXpmG6Q6KQBRcluHbA=
+			PJ19XYvM2W//HiirN2+R8fYQf6Wlf+O5mrLIfk6jgWU=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LM1BKw3vL+0Z/f3200HbLlCWZ9RZaOMXnDd9QceTQ7k=
+			q+fytXYCNXKC0lnLIY8Sgx8b272gQgpDdHbF9Jd7Za4=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1tdXvA7Ey8YQrtEnfHYu+WxknIWP02Wie/vPC5Neyu0=
+			GXKy1CKuhLgBB/GWBl4U0RqOZLDLWNpGTgu1Ma553nY=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LM1BKw3vL+0Z/f3200HbLlCWZ9RZaOMXnDd9QceTQ7k=
+			q+fytXYCNXKC0lnLIY8Sgx8b272gQgpDdHbF9Jd7Za4=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bMjbYub6bmp5dUhsE9EJxl0dZHvtb43NFBabm2x7IZY=
+			ujUWKqTZhueT4HXiX2gx2s7QPw0V25//Z3rVsVLY4b8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
