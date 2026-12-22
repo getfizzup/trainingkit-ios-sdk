@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		OjZETUf0K+BT3SS4MafzbxQO3OM=
+		B8gEwNcyNzh8KkXlsabppEEltLc=
 		</data>
 		<key>BebasNeue.otf</key>
 		<data>
@@ -30,51 +30,51 @@
 		</data>
 		<key>Headers/TrainingKit-Swift.h</key>
 		<data>
-		fq7G7c5uspo4Y+SJrDI6DA84Oss=
+		dE7vXKF1uFA1pMH0oTdV/TIJOHU=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2lzgDBxuVjeAYidaCY+BevLq+2A=
+		jrEMOFi4L93VToXyCU3vGSi3ato=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		DHuJoVeuvrH0hzVQLYXJHx5ruG0=
+		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		3fCrCWTWBdr56KoY11cAdtvOfeA=
+		bGPOD4RcmT9DKfEmFAuZ2mn3y7E=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		mvaT+vG/qlGi7WdzsjMe9dBTTQA=
+		kJpKLAn+9mWZr21osLqlQIv231A=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		3fCrCWTWBdr56KoY11cAdtvOfeA=
+		bGPOD4RcmT9DKfEmFAuZ2mn3y7E=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hRM31YeBSBlU/yISYWUGKS/J80M=
+		FlrLWBI7LdqvvmZkdmtHs5rmodQ=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		DHuJoVeuvrH0hzVQLYXJHx5ruG0=
+		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XX8tTEkQr99si0ui+PfNgAr3ecw=
+		0IsLQSAbShMeyXtewR/aB96RQQk=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		YLDE8A3e76wy5WX2hoE11sAie2U=
+		d3Q3hgdd4X8ZlwtLP/eTjWSnWE4=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XX8tTEkQr99si0ui+PfNgAr3ecw=
+		0IsLQSAbShMeyXtewR/aB96RQQk=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vzi0IMrz+QhhUsFm1gICjvM74yo=
+		5WU67GmOgTaQYjBQOViYqsQPY1s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -110,7 +110,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Kvdv0VVqxBN5XIoXT87l52kSAXw=
+			h0Ilkfxudi9s+qMYpOFeS/9pqa4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -155,7 +155,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xoJU/SwY3iIaTYFRGfWUrG3lfWI=
+			xrBQ1iXPsyIYFqioir+12My/iOA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -200,7 +200,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			728ivL3EayNRtG4ipfkfx+avsr8=
+			wkKSHZma+fJqsj3bmtMja4GjTvw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -245,7 +245,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			PB/qW4PDvWxw43eqF5iVYAqP1Ow=
+			zs90OXKoE9+Lj9DcGF7SUMTQbrY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -281,7 +281,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Mp/OfmrjhWYgw9FcMduvZ/9EtkI=
+			BkCDMWc8hpVNBoYojLqp9l/cISc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -326,7 +326,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			HxQtCEoZb5LlE6qBzMiyxfcpNnU=
+			ZUQU/fLdB8CGUkPUi+VT4vcsgnk=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -406,7 +406,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			CHEPnIhJE35saAe+1x0zJOBdKg4=
+			gtifJz3EUgshKvp8TfkK4Kg/fdM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -442,7 +442,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wus31VNWs5BzrakSBQD8yqdfOOE=
+			mrJgQeBF2XOrhRxsphOFm6J9etk=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -499,7 +499,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kynE7RASshL7nHSDUMYOYP+9iUokvMOWdG+14CQsPOc=
+			JIsXl3xb1pgSo5VDWfMFbYfQbqFiTHy92FVeNVYDmqI=
 			</data>
 		</dict>
 		<key>BebasNeue.otf</key>
@@ -541,77 +541,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			059fGXOs4UZ1xvhoQzTWYEnt1dNFBkMBQSB7dJKZzoU=
+			9lnJCNTrpVKG4WKW0la2dUOKr1YADOyKzbP9hsRn+iQ=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vyTcaJ2NqFpURft8GNx9uubKbtdNB+bYMf8DNdXyDVk=
+			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zLkYoDaGZScaffp4cWjgiRcEpPutZuCTQQGkhsM6vlo=
+			BEVNTvv79gqCVgipCQEOPfHxBF+r0esd347eUxsEnjg=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H86RzzXFIn+8rB7oO85AObKWv2Cl6ojKonKRNLsF6v0=
+			TAYimtcE2cxzlyJ+Oa5S3WXcXIcBPMkjnP6UFC/+gps=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zLkYoDaGZScaffp4cWjgiRcEpPutZuCTQQGkhsM6vlo=
+			BEVNTvv79gqCVgipCQEOPfHxBF+r0esd347eUxsEnjg=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tS620hV5utQV72eWWax+Mwtsd3OMFeGzyUQFFIOVPpQ=
+			RV6iqnz4nxpHFAieoysbEGjkmRtP7lmfliXe+Zo+IQ8=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vyTcaJ2NqFpURft8GNx9uubKbtdNB+bYMf8DNdXyDVk=
+			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q+fytXYCNXKC0lnLIY8Sgx8b272gQgpDdHbF9Jd7Za4=
+			t0M/CrITIzyJtIoCrh62FGfa9WieQ46OITW4BZyFR+s=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GXKy1CKuhLgBB/GWBl4U0RqOZLDLWNpGTgu1Ma553nY=
+			BAiLpugwcgj3DqsFiIdIXkZP4rUnSvCZTDE1V88r8Qk=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q+fytXYCNXKC0lnLIY8Sgx8b272gQgpDdHbF9Jd7Za4=
+			t0M/CrITIzyJtIoCrh62FGfa9WieQ46OITW4BZyFR+s=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SBt4ieY6aL3p7X/JBUyiBoMHJoTdSIUKN+h5cjqUUF4=
+			aGWdOUFqzYfSTX3UrdtRlKOjbVO0kps9NN7zCg4y7xQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -657,7 +657,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QYTpamEt8222UEc8PpePST46YPd6TTYD4tK1O4JmqOM=
+			Fdp7SZt4lXw05QIQ+B6Kpi1BwAF0ZRi5xxF7aVAut4M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -702,7 +702,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S64JVPO7WxgFNkgyAtMYx6/SeE724itheTRqFUhaOoE=
+			mVTOb5lSyp/52HUUUrd80QDaV1qORLpDB4/j4+Fub+M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -747,7 +747,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q30MoArv0U4wRhq9USnHHcVQ4KKq8t9V667H8j+0VbY=
+			/qw75oZ+5JiF9sR/daAl1bM/Vg5p8uUHd3NNMuOy1Xs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -792,7 +792,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s44ZT5D9V1SVRjpIn65p+n2LFhObxrOjaBBUnrpgrpU=
+			qvaLAKHXldbDk9Wk05Ct/sOYPpfOi3ng9eI4eXjHc/U=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -828,7 +828,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0+NEBbcr8lxa4G4JLCLyzDWHP09/QvuROPrvk5zcKH0=
+			aheJYko5UkOu0j6KIQ+oHqBJ/GH4e9mwxJMNX4BMtOc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -873,7 +873,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1mENFTabODZP5zkCq/beCWrcruf7ZH+P0YltZT4wV8A=
+			1T/hA6iVRwno3EafCqbK35LfyMwPE9E8g5vJVsCel8g=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -986,7 +986,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1Qxlcpu9l7qVxl7rgqJQw9TkXH6vgLmU08Cfv8LSMiI=
+			oYtZ8ZDVNy5ZgZCOWd+X4tLlOG5kcPbNyrowgDw7d0g=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1022,7 +1022,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZsY9dx3mnKL/TLXwkm6eHPwd4lLdbTK7zdi8p8Q7pSw=
+			HEXh0EjQgnTaoHModV2mVtIrSrlTgNXeZYEeb9mmGPk=
 			</data>
 			<key>optional</key>
 			<true/>

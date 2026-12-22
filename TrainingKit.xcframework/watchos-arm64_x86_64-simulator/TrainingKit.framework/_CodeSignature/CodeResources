@@ -6,15 +6,15 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		7lulSsGNC6oYJFixDNy0fhtP0Sk=
+		uzUPflcL9T07sQwGOV7XuKlBOKE=
 		</data>
 		<key>Headers/TrainingKit-Swift.h</key>
 		<data>
-		FO92uMqh2AyPvBLIMSerYjNfX+s=
+		+uANznB7Hk8Zi360yKxd3iQS1FQ=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		W/dDVv+6+dLSBBPBsiGVK+piPPE=
+		Ko/EMWB8bE66/vZ6jf5tpkDKC4w=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		Ue+dvC+C3Jd+LLCW7qZQcIOo0BM=
+		B+7NhO/ICGRcb1rxr5m17X0xgg4=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		+S6/tZIYQfIUUijmjIZN6Hj/mbw=
+		jO73e63oaZ98MGDyGLRnNDDrTMI=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		Ue+dvC+C3Jd+LLCW7qZQcIOo0BM=
+		B+7NhO/ICGRcb1rxr5m17X0xgg4=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		KfwX3ZbTB9ABGb4wr+OxYp+ofKw=
+		SdJrbUFshm/sBD+HUxbVHBjS99Y=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		Aqx1KX25x0IWNGZvcKFRXnctpcM=
+		9/S8WMSL6ozzJ9Jgb2N6mpv+i2I=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
-		aTeJarDPKBFFL+0fRCmJanO2u64=
+		BZOtH42qEegidp8SGekruAK2EG8=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		Aqx1KX25x0IWNGZvcKFRXnctpcM=
+		9/S8WMSL6ozzJ9Jgb2N6mpv+i2I=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		E0VXTE32OFaPztD1oUpSKcZ9I00=
+		Xen5Nkfm3Xci1qbGqqWnkxglJFQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -184,14 +184,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			U1qrxpm4gsuB6YM/usHlaH7DGXzhqFOj5ecoi8NBmuw=
+			UTY8yaQFjgsGGoD1pMP+/1sT6qkWJHyZozQNPD52ZMw=
 			</data>
 		</dict>
 		<key>Headers/TrainingKit-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XF5bF2Z4zYQBwjGjETxeM3gUCMFkUZu+UxMkwHTrtuU=
+			d+LXdOpnkWBTZRFDn0bHN6FRdu+kbXsbk/vkbVBcfQA=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
@@ -205,28 +205,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2FGHZaXQ+H+PmeuTKyz1WtYQpql2us0CGwR66nJJq5I=
+			R3/jhvM23uDQZPkCl2/YIScdcbqP4M/+pmrOE+X37II=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qlP7+xFIyyZlkWCOXg+ht7IaJxPog4qzJEmu0E+fW6M=
+			ebqHIwjEwpjBYXCeBlbzYvj8nYCm4RMbseg0saq/81o=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2FGHZaXQ+H+PmeuTKyz1WtYQpql2us0CGwR66nJJq5I=
+			R3/jhvM23uDQZPkCl2/YIScdcbqP4M/+pmrOE+X37II=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U6Ji3YJ+G7YmbdEWncU4dL6W5nY7hmaFjwTsBD0kUtc=
+			jNlj0rZCbRkubZP9IkIDKC2dGJVYqcsVL7+zLNv903U=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
@@ -240,28 +240,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uhLSTaXcY7DlPTjxUgyENwAgYv2U58jl95UHa1Q3sUQ=
+			GtV68E8eeYD+9xZM40Wwxyg8/Fvrj267sG+3wVrSW+4=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/j82xwoFFIbPmeE2sMOrdQVImF9dW040F0H+FhAzWx0=
+			hDwNrVuc3I95RhBQhuEcty6E2q3Q1UeUl32HtxXM9D0=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uhLSTaXcY7DlPTjxUgyENwAgYv2U58jl95UHa1Q3sUQ=
+			GtV68E8eeYD+9xZM40Wwxyg8/Fvrj267sG+3wVrSW+4=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			agqk0DbpP06QNSkLaruTbkK2EzpqzZQnmXkr7bsCGbc=
+			0H7QO+DiYTgTKUZia4lanjNbI+HN0aY7qoiNVUXPTbQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
