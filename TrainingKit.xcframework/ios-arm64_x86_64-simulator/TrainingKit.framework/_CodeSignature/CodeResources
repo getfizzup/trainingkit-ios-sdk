@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		/G3ytWCqRNuBXLsm1++tGdP+Ies=
+		B8gEwNcyNzh8KkXlsabppEEltLc=
 		</data>
 		<key>BebasNeue.otf</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		UL3cyuo604f+C392cNUcKibLCm4=
+		Gm6B+wUQ8xeqatxbvxMvuI9NVB8=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
+		2HnXnzzPfPXfanjVsrvcLcaW4hs=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		FlrLWBI7LdqvvmZkdmtHs5rmodQ=
+		PNR8UV72zumnBb+WMNaIfcXsrLc=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
+		2HnXnzzPfPXfanjVsrvcLcaW4hs=
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5WU67GmOgTaQYjBQOViYqsQPY1s=
+		hgnuEB//qwMWZ4ZC7w+DghNx/vo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -499,7 +499,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			B0Y73g6y9UdNdsrwl/+IMA3lFEbSWXZAtqAKmqVxGh8=
+			JIsXl3xb1pgSo5VDWfMFbYfQbqFiTHy92FVeNVYDmqI=
 			</data>
 		</dict>
 		<key>BebasNeue.otf</key>
@@ -548,7 +548,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
+			c5nKazdxE0vnVxERLghanLQA9a67rR9q5VLHTiaeTgM=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -576,14 +576,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RV6iqnz4nxpHFAieoysbEGjkmRtP7lmfliXe+Zo+IQ8=
+			aY9et/JyWg4yrdt1QLPgj174z51pGFjS2EwwSL5OcOs=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
+			c5nKazdxE0vnVxERLghanLQA9a67rR9q5VLHTiaeTgM=
 			</data>
 		</dict>
 		<key>Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -611,7 +611,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aGWdOUFqzYfSTX3UrdtRlKOjbVO0kps9NN7zCg4y7xQ=
+			zL9DRsw4r+WK1B71AnxsYqBpv37/zhGONalKM0rzLXo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

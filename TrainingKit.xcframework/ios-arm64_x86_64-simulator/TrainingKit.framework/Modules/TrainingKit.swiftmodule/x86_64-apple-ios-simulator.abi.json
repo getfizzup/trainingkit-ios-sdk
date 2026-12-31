@@ -32466,21 +32466,28 @@
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18291,
+      "offset": 18057,
+      "length": 3,
+      "value": "-16"
+    },
+    {
+      "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 18303,
       "length": 3,
       "value": "-10"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "FloatLiteral",
-      "offset": 26275,
+      "offset": 26287,
       "length": 5,
       "value": "0.500"
     },
     {
       "filePath": "\/Users\/benoit\/Developer\/workoutkit-ios\/TrainingKit\/TrainingKit\/TrainingKit\/Controllers\/ClassicWorkoutController.swift",
       "kind": "BooleanLiteral",
-      "offset": 27422,
+      "offset": 27434,
       "length": 4,
       "value": "true"
     },

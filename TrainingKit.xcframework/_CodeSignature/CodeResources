@@ -34,11 +34,11 @@
 		</data>
 		<key>ios-arm64/TrainingKit.framework/Info.plist</key>
 		<data>
-		NgVLft0hhSq7pv2pPpg22d0o05U=
+		qgu2BxWsxj/ziKeMkjsLJoD2tj8=
 		</data>
 		<key>ios-arm64/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		OteqQTS1Yf3WnOXzW8Nr1c5YUh4=
+		JRzhs2sg1tOsC0gD4Knqt8dHCKU=
 		</data>
 		<key>ios-arm64/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64/TrainingKit.framework/TrainingKit</key>
 		<data>
-		/phEqnCeqPEmvXzdLx/f2M/2LxE=
+		lplZr/7LQSVEEcZcj3VjcL/uW1U=
 		</data>
 		<key>ios-arm64/TrainingKit.framework/VocalAnimation.json</key>
 		<data>
@@ -474,7 +474,7 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Assets.car</key>
 		<data>
-		/G3ytWCqRNuBXLsm1++tGdP+Ies=
+		B8gEwNcyNzh8KkXlsabppEEltLc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/BebasNeue.otf</key>
 		<data>
@@ -502,11 +502,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Info.plist</key>
 		<data>
-		UL3cyuo604f+C392cNUcKibLCm4=
+		Gm6B+wUQ8xeqatxbvxMvuI9NVB8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
+		2HnXnzzPfPXfanjVsrvcLcaW4hs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -522,7 +522,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		lM+o0Mquy3SrhlOeEHN/M4ixXFA=
+		2HnXnzzPfPXfanjVsrvcLcaW4hs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -546,7 +546,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/TrainingKit</key>
 		<data>
-		UTuGKPaasuaO4NLvG31t7x1i1mo=
+		N/M2BtEZeAigb/Wh1hrEn3ugLnI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/VocalAnimation.json</key>
 		<data>
@@ -554,7 +554,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/_CodeSignature/CodeResources</key>
 		<data>
-		VvmUicDEgkScgMzXe4qkwphIKJI=
+		5LCtTEh18vfeN59Rt4Y37FOtqA0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/da.lproj/TrainingKitWatch.strings</key>
 		<dict>
@@ -970,7 +970,7 @@
 		</data>
 		<key>watchos-arm64_arm64_32/TrainingKit.framework/Info.plist</key>
 		<data>
-		+e+QBv735VBbFcOsy7in9DoRCL8=
+		ZdOZh1OS8YSx+br1aqcruWYh0nA=
 		</data>
 		<key>watchos-arm64_arm64_32/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
@@ -1139,7 +1139,7 @@
 		</data>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/Info.plist</key>
 		<data>
-		iRM7zuVtq17Vg8h3woH2+WGgEXw=
+		HbAqdGDF00N64OiFP/AoIwCBWdQ=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
@@ -1179,11 +1179,11 @@
 		</data>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/TrainingKit</key>
 		<data>
-		USnK66EAVKZz/nvAgXQqXDGuKWY=
+		XcmFOVqXuIPB2W2QibJXDasBGMY=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/_CodeSignature/CodeResources</key>
 		<data>
-		4iL0rXBN6xFQo28PoR3yNcUhQlE=
+		DP/F5hlms9vICN2E+g0fpGT/HGE=
 		</data>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/da.lproj/TrainingKitWatch.strings</key>
 		<dict>
@@ -1358,14 +1358,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yWssSwFkR93mpeEzbPK2IDhoKIXoym1aUpjRzQj+uf0=
+			/HJNMdD2ZTFLxEEW6Kb+Dfq+Loeq7AOR/a6B3nEnSC0=
 			</data>
 		</dict>
 		<key>ios-arm64/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Zt2aLEOv5mQPL2vzS9kZ4iIBpJfNK/mvoyywgN/t2E=
+			1be7s7ufkgVFJ/Bybn5mSFw6GeUGWRAWTYvM8yrOeUc=
 			</data>
 		</dict>
 		<key>ios-arm64/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -1407,7 +1407,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Ip8S2Ox2p2rCcH1GDFkUhkTGyaiSIE0Tf2JSZqdRiI=
+			Xfm1PwoenXrEzmwoJokvny1Axa83gFGNBKQ2XYuDPIU=
 			</data>
 		</dict>
 		<key>ios-arm64/TrainingKit.framework/VocalAnimation.json</key>
@@ -1858,7 +1858,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			B0Y73g6y9UdNdsrwl/+IMA3lFEbSWXZAtqAKmqVxGh8=
+			JIsXl3xb1pgSo5VDWfMFbYfQbqFiTHy92FVeNVYDmqI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/BebasNeue.otf</key>
@@ -1907,14 +1907,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1xxL2SgkuDSWvnoDPVOiCTmat8pkMCjH15Eq6EPdaWI=
+			LW5Nw4Ajax3zFaUDAtJLgKQy0dRZ7hrPecKPlI16Rz4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
+			c5nKazdxE0vnVxERLghanLQA9a67rR9q5VLHTiaeTgM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -1942,7 +1942,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sTkMuza0HP6EOaGMmhkpxGnisDVVxrO2fuWQOJeLDXQ=
+			c5nKazdxE0vnVxERLghanLQA9a67rR9q5VLHTiaeTgM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -1984,7 +1984,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JZYXIgOTmdnofKgr0O01O+vnCpcujtC54w+AI6rXqP4=
+			F845qQ9Vb6LQjoBHrSibg4Jjn1J0U46O6fwQmZXR3xE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/VocalAnimation.json</key>
@@ -1998,7 +1998,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GD9FlYj5Iyj+bqjKkHakB6oxikdZplpyDX3QfdVhvc0=
+			UhRU/W0OzD4oCjiP6gc6gBycy397wvFJ2pvX59g0qV4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/TrainingKit.framework/da.lproj/TrainingKitWatch.strings</key>
@@ -2456,7 +2456,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OepjH240MhWkzr8cacGgPU5r50Rn5S2q9NRe/VJLnCU=
+			5T4exqcN01xiN30O9oa5tCdc6FmixM9WlEtCubR7qDc=
 			</data>
 		</dict>
 		<key>watchos-arm64_arm64_32/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-watchos.abi.json</key>
@@ -2664,7 +2664,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CRrtveHoNNtTXLeAMN8QlhwlScGwfVGnZ/6WBtZRKHs=
+			RoTkSZcjx275kM6jx0+Rx46puLY3s6BX2iiwt2/3pn8=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/Modules/TrainingKit.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
@@ -2734,14 +2734,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aSLXPF0FKZkMOQDcIMIfVv8W4aj5glC81Jvy4eSWo5U=
+			yaRGaxp9H7kD6zpPlTqXg9CBypFjETuveRg2lUUcsSc=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Sw+Fibt5abGNVxD+a+yS5w3H61pr1UG/JDGgkw8EQxo=
+			qw5H0lfSr60NGNkQxlazd6N/CN85QaXm/6yk6LCttDw=
 			</data>
 		</dict>
 		<key>watchos-arm64_x86_64-simulator/TrainingKit.framework/da.lproj/TrainingKitWatch.strings</key>
